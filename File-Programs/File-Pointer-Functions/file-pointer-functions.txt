@@ -1,0 +1,10 @@
+seekg(3): when reading a file , this function place the file pointer at 3rd position.
+
+
+seekp(3): when writing a file , this function place the file pointer at 3rd position.
+
+
+tellg(): when reading a file , this function returns the file pointer position.
+
+
+tellp(): when writing a file , this function returns the file pointer position.

@@ -1,0 +1,22 @@
+// unary ope. overload : args 0
+// binary ope. overload : args more than 0
+
+class object {
+	int a;
+public:
+	inline void operator --()
+	{
+		a++;
+	}
+};
+main() {
+
+	int num = 5; // int built-in type
+	num++;  ++num; // unary
+	num = num + 1; // binary
+
+	object o(5); obeject udt
+	o--;// error
+	++o;
+		
+}
